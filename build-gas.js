@@ -107,6 +107,9 @@ console.log(`[GAS Builder] Final HTML size: ${finalHtml.length} bytes`);
 fs.copyFileSync('src/gas/Code.js', 'dist-gas/Code.js');
 console.log('[GAS Builder] Copied Code.js -> dist-gas/Code.js 🔌');
 
+fs.copyFileSync('src/gas/TaskInbox.js', 'dist-gas/TaskInbox.js');
+console.log('[GAS Builder] Copied TaskInbox.js -> dist-gas/TaskInbox.js 📥');
+
 fs.copyFileSync('appsscript.json', 'dist-gas/appsscript.json');
 console.log('[GAS Builder] Copied appsscript.json -> dist-gas/appsscript.json ⚙️');
 
